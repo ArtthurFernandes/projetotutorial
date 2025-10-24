@@ -57,7 +57,10 @@ onMounted(async () => {
   section{
     padding: 2rem;
   }
-
+  .content {
+    display: flex;
+    gap: 2rem;
+  }
   .companies {
     display: flex;
     gap: 1rem;
